@@ -37,7 +37,7 @@ As a **Leamc staff member**, I want **my IT problems logged and followed up** so
 | Task | Estimate |
 |---|---|
 | 01.1 Design the request log template with the IT technician | 2 h |
-| 01.2 Agree on P1–P3 priority levels | 0.5 h |
+| 01.2 Agree P1–P3 priority levels with the IT technician | 0.5 h |
 | 01.3 Log new requests on each on-site day | 1 h |
 | 01.4 Close requests with fix notes | 1 h |
 

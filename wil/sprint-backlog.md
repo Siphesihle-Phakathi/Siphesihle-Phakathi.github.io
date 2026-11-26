@@ -34,7 +34,7 @@ A sprint backlog is the plan for one sprint: the sprint goal, the stories the te
 | US-10 (3 pts) | Add current tasks with owners and due dates | Me | 2 h | <span class="badge done">Done</span> |
 | US-10 (3 pts) | Agree the update routine with my supervisor | Me + supervisor | 0.5 h | <span class="badge done">Done</span> |
 | US-01 (5 pts) | Design the request log template with the IT technician | Me + IT technician | 2 h | <span class="badge done">Done</span> |
-| US-01 (5 pts) | Agree on P1–P3 priority levels | Me | 0.5 h | <span class="badge done">Done</span> |
+| US-01 (5 pts) | Agree P1–P3 priority levels with the IT technician | Me + IT technician | 0.5 h | <span class="badge done">Done</span> |
 | US-01 (5 pts) | Log new requests on each on-site day | Me | 1 h | <span class="badge done">Done</span> |
 | US-01 (5 pts) | Close requests with fix notes | Me | 1 h | <span class="badge done">Done</span> |
 | US-11 (2 pts) | Create the minutes template | Me | 1 h | <span class="badge done">Done</span> |
@@ -164,7 +164,7 @@ A sprint backlog is the plan for one sprint: the sprint goal, the stories the te
 | US-15 (5 pts) | Outline the pack | Me | 1 h | <span class="badge done">Done</span> |
 | US-15 (5 pts) | Collect the status of open items | Me | 1 h | <span class="badge done">Done</span> |
 | US-15 (5 pts) | Write the pack | Me | 3 h | <span class="badge progress">In progress</span> |
-| US-15 (5 pts) | Review with mentor and supervisor | Me + supervisor | 1 h | <span class="badge todo">To do</span> |
+| US-15 (5 pts) | Review with mentor and supervisor | Me + mentor and supervisor | 1 h | <span class="badge todo">To do</span> |
 
 **Sprint review:** Documentation review and induction checklist done (5 points). Hand-over pack (5 points) carried over to Sprint 7.
 
