@@ -33,7 +33,7 @@ This page holds my evidence for each criterion in the Digital Portfolio rubric. 
 | GitHub Education | Student application verified on 31 March 2026. The Student Developer Pack is active until 31 March 2028. |
 | Repositories | [Profile README](https://github.com/Siphesihle-Phakathi/Siphesihle-Phakathi) and [this portfolio's source](https://github.com/Siphesihle-Phakathi/Siphesihle-Phakathi.github.io) |
 
-![GitHub Education benefits page showing my verified student status](/assets/img/github-education.png)
+My verified student status is shown under **GitHub Settings → Education benefits**: *"Coupon applied · Verified (benefits available) on March 31, 2026 · Application Type: Student"*, with benefits valid until 31 March 2028. Only the account owner can see that page, so I can show it live on request.
 
 ## 2. CV coded in Markdown {#markdown-cv}
 
@@ -114,8 +114,8 @@ If the player does not load, [open the video directly](https://github.com/user-a
 | Source repository | [Siphesihle-Phakathi/Siphesihle-Phakathi.github.io](https://github.com/Siphesihle-Phakathi/Siphesihle-Phakathi.github.io) |
 | Site type | GitHub Pages user site, built with Jekyll from the `main` branch |
 | Pages in Markdown | Home, CV, Work Readiness, WIL Placement and six WIL artefact pages |
-
-![GitHub Pages settings showing the site is live](/assets/img/github-pages.png)
+| Settings → Pages | *"Your site is live at https://siphesihle-phakathi.github.io/"*. Source: Deploy from a branch (`main`, `/ (root)`) |
+| Deployment history (public) | [pages-build-deployment workflow runs](https://github.com/Siphesihle-Phakathi/Siphesihle-Phakathi.github.io/actions) and [github-pages deployments](https://github.com/Siphesihle-Phakathi/Siphesihle-Phakathi.github.io/deployments) |
 
 ### Reflection 4: using GitHub Pages (STAR) {#reflection-pages}
 
