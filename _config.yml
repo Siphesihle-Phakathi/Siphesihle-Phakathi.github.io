@@ -1,0 +1,14 @@
+title: Siphesihle Phakathi
+description: GitHub Portfolio of Evidence for Project Presentation 3 (PRP371S), Diploma in ICT (Communication Networks), Cape Peninsula University of Technology.
+author: Siphesihle Phakathi
+lang: en-ZA
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
